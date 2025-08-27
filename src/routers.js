@@ -1,4 +1,4 @@
-import SignupPage from "./components/SignupPage.vue";
+/*import SignupPage from "./components/SignupPage.vue";
 import LoginPage from "./components/LoginPage.vue";
 import Store from "./components/Store.vue";
 import { createWebHistory, createRouter } from "vue-router";
@@ -24,4 +24,4 @@ const router = createRouter({
     routes
 });
 
-export default router;
+export default router;*/

@@ -80,10 +80,6 @@ export default {
 	},
 	mounted() {
 		this.fetchProducts();
-		const userInfo = localStorage.getItem('user-info');
-		if (!userInfo) {
-			this.$router.push({ name: 'SignupPage' });
-		}
 	}
 }
 </script>
