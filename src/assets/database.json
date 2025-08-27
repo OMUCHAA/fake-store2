@@ -1,0 +1,154 @@
+{
+  "users": [
+    {
+      "id": "0700",
+      "name": "Shem Omuchanchi",
+      "email": "omucha@testing.com",
+      "password": "654321"
+    },
+    {
+      "name": "shem",
+      "email": "shem@test.com",
+      "password": "1234wtg",
+      "id": "c9c8"
+    },
+    {
+      "id": "6883",
+      "name": "omu shem",
+      "email": "shem@omu.com",
+      "password": "poiup123"
+    },
+    {
+      "id": "5151",
+      "name": "shem",
+      "email": "omu@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "f3eb",
+      "name": "shem omuc",
+      "email": "omuc@gmail.com",
+      "password": "asdfdfdfd"
+    },
+    {
+      "id": "a955",
+      "name": "shem injili",
+      "email": "inj@gmail.com",
+      "password": "sdfg"
+    },
+    {
+      "id": "1125",
+      "name": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "90ce",
+      "name": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "3acb",
+      "name": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "d8b8",
+      "name": "David Kweya",
+      "email": "David@gmail.com",
+      "password": "123654"
+    },
+    {
+      "id": "24ba",
+      "name": "Mama Josaya",
+      "email": "mama@gmail.com",
+      "password": "098765"
+    },
+    {
+      "id": "0a70",
+      "name": "Mama Josaya",
+      "email": "mama@gmail.com",
+      "password": "098765"
+    },
+    {
+      "id": "d8d5",
+      "name": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "e386",
+      "name": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "c42b",
+      "name": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "7b24",
+      "name": "Dero Ungaya",
+      "email": "unagaya@.com",
+      "password": "4545454"
+    },
+    {
+      "id": "0efd",
+      "name": "Dero Ungaya",
+      "email": "unagaya@.com",
+      "password": "4545454"
+    },
+    {
+      "id": "0757",
+      "name": "Patrice Paul",
+      "email": "Paulo@gmail.com",
+      "password": "2323232"
+    },
+    {
+      "id": "03d1",
+      "name": "Patrice Paul",
+      "email": "Paulo@gmail.com",
+      "password": "2323232"
+    },
+    {
+      "id": "8ae6",
+      "name": "Patrice Paul",
+      "email": "Paulo@gmail.com",
+      "password": "2323232"
+    },
+    {
+      "id": "5708",
+      "name": "Patrice Paul",
+      "email": "Paulo@gmail.com",
+      "password": "2323232"
+    },
+    {
+      "id": "21e4",
+      "name": "Patrice Paul",
+      "email": "Paulo@gmail.com",
+      "password": "2323232"
+    },
+    {
+      "id": "0b20",
+      "name": "Domi Zobo",
+      "email": "Zobo@gmail.com",
+      "password": "swswsw"
+    },
+    {
+      "id": "339d",
+      "name": "wavinya ndeti",
+      "email": "ndeti@gmail.com",
+      "password": "4545454"
+    },
+    {
+      "id": "9f07",
+      "name": "Santi Kazola",
+      "email": "kazola@gmail.com",
+      "password": "654321"
+    }
+  ]
+}
